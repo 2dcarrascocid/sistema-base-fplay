@@ -27,15 +27,15 @@
     "sanitize-html": "2.18.1"
   },
   "devDependencies": {
-    "@types/aws-lambda": "8.10.164",
-    "@types/node": "24.19.2",
+    "@types/aws-lambda": "8.10.165",
+    "@types/node": "26.6.12",
     "@types/pg": "8.23.1",
-    "@vitest/coverage-v8": "4.1.12",
+    "@vitest/coverage-v8": "5.1.2",
     "esbuild": "0.28.2",
-    "serverless": "4.43.0",
-    "typescript": "6.0.3",
-    "vitest": "4.1.12",
-    "tsx": "4.23.13",
+    "serverless": "4.49.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2",
+    "tsx": "4.23.15",
     "@types/sanitize-html": "2.16.1"
   }
 }
